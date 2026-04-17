@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PSD View</string>
+    <string name="open_psd">Open PSD</string>
+    <string name="no_file">No PSD loaded. Tap "Open PSD" to pick a file.</string>
+    <string name="parsing">Parsing…</string>
+    <string name="layers">Layers</string>
+</resources>
